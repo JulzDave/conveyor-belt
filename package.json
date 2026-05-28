@@ -1,0 +1,29 @@
+{
+    "name": "conveyor-belt",
+    "displayName": "Conveyor Belt",
+    "description": "A minimal VS Code extension container for arbitrary ZIP assets.",
+    "version": "0.0.1",
+    "publisher": "JulZDave",
+    "icon": "assets/icon.png",
+    "engines": {
+        "vscode": "^1.80.0"
+    },
+    "main": "extension.js",
+    "activationEvents": [
+        "*"
+    ],
+    "categories": [
+        "Other"
+    ],
+    "contributes": {},
+    "scripts": {
+        "package": "npx vsce package",
+        "publish": "npx vsce publish"
+    },
+    "keywords": [
+        "conveyor",
+        "zip",
+        "assets",
+        "extension"
+    ]
+}

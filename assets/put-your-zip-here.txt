@@ -1,0 +1,4 @@
+This placeholder file is inside the assets directory.
+Put your ZIP file alongside this file, for example:
+
+  assets/your-asset.zip

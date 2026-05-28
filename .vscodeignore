@@ -1,0 +1,13 @@
+node_modules
+.vscode
+.git
+*.code-workspace
+.DS_Store
+npm-debug.log
+.vscode-test
+coverage
+logs
+*.log
+**/*.zip
+**/*.tar
+**/*.tgz
